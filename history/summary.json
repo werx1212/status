@@ -4,17 +4,17 @@
     "url": "https://ogurexxx.ru",
     "icon": "https://icons.duckduckgo.com/ip3/ogurexxx.ru.ico",
     "slug": "ogurexxx-ru",
-    "status": "down",
-    "uptime": "95.83%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.98%",
-    "uptimeMonth": "94.37%",
-    "uptimeYear": "95.83%",
-    "time": 1035,
-    "timeDay": 0,
-    "timeWeek": 968,
-    "timeMonth": 1069,
-    "timeYear": 1035,
+    "status": "up",
+    "uptime": "95.78%",
+    "uptimeDay": "97.21%",
+    "uptimeWeek": "97.58%",
+    "uptimeMonth": "94.28%",
+    "uptimeYear": "95.78%",
+    "time": 1031,
+    "timeDay": 794,
+    "timeWeek": 946,
+    "timeMonth": 1060,
+    "timeYear": 1031,
     "dailyMinutesDown": {
       "2026-11-09": 578,
       "2026-11-08": 66,
@@ -23,7 +23,8 @@
       "2026-12-05": 227,
       "2026-12-07": 684,
       "2026-12-06": 686,
-      "2026-12-27": 204
+      "2026-12-27": 204,
+      "2026-12-29": 40
     }
   }
 ]
